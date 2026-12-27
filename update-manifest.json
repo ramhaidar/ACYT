@@ -1,31 +1,31 @@
 {
-  "version": "0.3.2",
-  "notes": "Release v0.3.2",
-  "pub_date": "2026-09-17T20:57:16.595Z",
+  "version": "0.3.3",
+  "notes": "Release v0.3.3",
+  "pub_date": "2026-12-27T23:16:55.747Z",
   "platforms": {
     "windows-x86_64": {
-      "archive_url": "https://github.com/ramhaidar/ACYT/releases/download/v0.3.2/Ahmed-Clipper_0.3.2_x64-setup.exe.7z",
-      "archive_sha256": "243587055e223361bcb16a0835f01abf6a1cfe9a176be615d96e282a580692cb",
-      "payload": "Ahmed-Clipper_0.3.2_x64-setup.exe",
-      "payload_sha256": "6b0a5df4a27cc92138f3a9ee7e23c2457b10c23c7327acbce0af76e167291538"
+      "archive_url": "https://github.com/ramhaidar/ACYT/releases/download/v0.3.3/Ahmed-Clipper_0.3.3_x64-setup.exe.7z",
+      "archive_sha256": "82bc09dd3b5b426ba088c5c1e2c057abeba2d6c98e2261b67404b91dfa9fc4d4",
+      "payload": "Ahmed-Clipper_0.3.3_x64-setup.exe",
+      "payload_sha256": "788084d94655f6852337fda2e48f82b42601bb8c9f8fa2ef0de798a8e172b02e"
     },
     "darwin-aarch64": {
-      "archive_url": "https://github.com/ramhaidar/ACYT/releases/download/v0.3.2/Ahmed-Clipper_0.3.2_universal.app.tar.gz.7z",
-      "archive_sha256": "9a2cc8d32bc5f8c8637d07900c4435430ace993a8b8a9ee27eb47cbf5694bb4c",
-      "payload": "Ahmed-Clipper_0.3.2_universal.app.tar.gz",
-      "payload_sha256": "2056955394e43539e8c397406ef7cf675dda001fd6e6a2f7185aa834ca575e3a"
+      "archive_url": "https://github.com/ramhaidar/ACYT/releases/download/v0.3.3/Ahmed-Clipper_0.3.3_universal.app.tar.gz.7z",
+      "archive_sha256": "c9cb1fd1269eea274e6574b15caf79e11cb37a023e0459986eb6c2f53e18efef",
+      "payload": "Ahmed-Clipper_0.3.3_universal.app.tar.gz",
+      "payload_sha256": "3778f5e714e603fbf407a3e7e3519bbc973c8ff54d0ab84970364a27895441c6"
     },
     "darwin-x86_64": {
-      "archive_url": "https://github.com/ramhaidar/ACYT/releases/download/v0.3.2/Ahmed-Clipper_0.3.2_universal.app.tar.gz.7z",
-      "archive_sha256": "9a2cc8d32bc5f8c8637d07900c4435430ace993a8b8a9ee27eb47cbf5694bb4c",
-      "payload": "Ahmed-Clipper_0.3.2_universal.app.tar.gz",
-      "payload_sha256": "2056955394e43539e8c397406ef7cf675dda001fd6e6a2f7185aa834ca575e3a"
+      "archive_url": "https://github.com/ramhaidar/ACYT/releases/download/v0.3.3/Ahmed-Clipper_0.3.3_universal.app.tar.gz.7z",
+      "archive_sha256": "c9cb1fd1269eea274e6574b15caf79e11cb37a023e0459986eb6c2f53e18efef",
+      "payload": "Ahmed-Clipper_0.3.3_universal.app.tar.gz",
+      "payload_sha256": "3778f5e714e603fbf407a3e7e3519bbc973c8ff54d0ab84970364a27895441c6"
     },
     "linux-x86_64": {
-      "archive_url": "https://github.com/ramhaidar/ACYT/releases/download/v0.3.2/Ahmed-Clipper_0.3.2_amd64.AppImage.7z",
-      "archive_sha256": "3c86d61ffb49a1c01ec1a162297ac1640cc3688849be68f5552887ddf5ec753d",
-      "payload": "Ahmed-Clipper_0.3.2_amd64.AppImage",
-      "payload_sha256": "56beaf109940bfbb18bede4420ec036c8e220dbbebdcb1363e21cf0618395f14"
+      "archive_url": "https://github.com/ramhaidar/ACYT/releases/download/v0.3.3/Ahmed-Clipper_0.3.3_amd64.AppImage.7z",
+      "archive_sha256": "cdce794dc747d3020558f187dbe05770603c30022535ef91c7e8e795e1f98468",
+      "payload": "Ahmed-Clipper_0.3.3_amd64.AppImage",
+      "payload_sha256": "a690163e7501b3698b8bf57afc7846363bbc227eb11762c953605930b130e231"
     }
   }
 }
